@@ -1,0 +1,109 @@
+/* No inicio de todo arquivo CSS eu faço esse "reset" básico de margens,
+ padding e fonte, para ter 100% de aproveitamento da tela*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+/* Definindo fundo com imagem*/
+body {
+    background: url('img/background.png') no-repeat center center/cover;
+    color: white;
+}
+/* Cabeçalho com espaçamento entre logo e contatos*/
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+}
+/* Logo vertical com texto */
+.logo h1 {
+    font-size: 28px;
+    line-height: 25px;
+}
+.logo span {
+    font-size: 14px;
+}
+/* Estiliza a navegação do topo */
+nav {
+    text-align: right;
+}
+nav a {
+    color: #00ffae;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav p {
+    font-size: 14px;
+}
+/* Section principal*/
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 10%;
+}
+/* Texto do lado esquerdo */
+.texto-esquerda {
+    max-width: 50%;
+}
+.texto-esquerda h4 {
+    color: #00ffae;
+    margin-bottom: 10px;
+}
+.texto-esquerda h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+.texto-esquerda p {
+    font-size: 16px;
+    color: #e0e0e0;
+}
+/* forms do lado direito*/
+.formulario {
+    background-color: #0c0c0c;
+    padding: 30px;
+    max-width: 400px;
+    box-shadow: 5px 5px #ffffff;
+}
+.formulario h2 {
+    color: #00ffae;
+    margin-bottom: 10px;
+}
+.formulario p {
+    font-size: 14px;
+    color: #ccc;
+    margin-bottom: 20px;
+}
+/* Campos do formulário */
+.formulario form input,
+.formulario form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: none;
+}
+/* Botão de enviar */
+.formulario button {
+    background-color: #00ffae;
+    color: black;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    font-weight: bold;
+    cursor: pointer;
+}
+/* redes sociais*/
+.social {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+.social a {
+    margin: 0 20px;
+}
+.social img {
+    width: 25px;
+    height: 25px;
+}
